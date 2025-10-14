@@ -31,6 +31,16 @@ DEBUG = True
 
 ALLOWED_HOSTS = ['*']
 
+# CSRF and HTTPS Configuration for Replit
+CSRF_TRUSTED_ORIGINS = [
+    'https://*.repl.co',
+    'https://*.id.repl.co',
+    'https://*.replit.app',
+    'https://*.replit.dev',
+]
+
+# Tell Django to trust Replit's proxy headers for HTTPS
+SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 
 # Application definition
 
